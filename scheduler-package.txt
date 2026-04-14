@@ -1,0 +1,1 @@
+pip install numpy scipy matplotlib ipython scikit-learn pandas "dask[complete]" distributed dask-ml seaborn jupyter notebook cloudpickle bokeh
